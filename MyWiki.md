@@ -5,8 +5,8 @@
 Конфиги
 
 slave.cnf
-`[mysqld]
 
+[mysqld]
 binlog-format = ROW
 binlog-checksum = crc32
 gtid-mode = on
@@ -18,4 +18,3 @@ slave_net_timeout = 3600
 #for slave
 #read_only = ON
 #super_read_only = ON
-`
