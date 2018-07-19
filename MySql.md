@@ -1,8 +1,8 @@
 # Репликация
 
-Конфиги
+## Конфиги
 
-slave.cnf
+**slave.cnf**
 ```
 [mysqld]
 binlog-format = ROW
@@ -17,3 +17,10 @@ slave_net_timeout = 3600
 #read_only = ON
 #super_read_only = ON
 ```
+
+## Зарпосы
+**Создать ридонли пользователя**
+```
+GRANT SELECT ON database_name.* TO 'read-only_user_name'@'host_name or IP_address' IDENTIFIED BY 'password';
+```
+
