@@ -2,7 +2,7 @@
 
 Запускать все с правами администратора
 
-> VBoxManage internalcommands listpartitions -rawdisk \\.\PhysicalDrive1
+> VBoxManage internalcommands listpartitions -rawdisk \\.\PhysicalDrive0
 
 > VBoxManage internalcommands createrawvmdk -filename "D:\Partintion3.vmdk" -rawdisk \\.\PhysicalDrive0 -partitions 3
 
